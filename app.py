@@ -115,7 +115,7 @@ def main():
     model_config = config.get("models", {})
     class_names = config.get("class_names", DEFAULT_CONFIG["class_names"])
 
-    st.title("🔍 Industrial Defect Detection")
+    st.title("Industrial Parts Defect Detection")
     st.caption("Capture or upload an image, choose a trained model, and run image classification.")
 
     with st.sidebar:
