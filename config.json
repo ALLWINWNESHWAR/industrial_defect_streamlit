@@ -1,0 +1,24 @@
+{
+    "class_names": [
+        "Black Marks",
+        "Dull Image",
+        "Good Image"
+    ],
+    "models": {
+        "Custom CNN": {
+            "file": "industrial_defect_cnn.keras",
+            "image_size": [224, 224],
+            "preprocessing": "rescale_1_255"
+        },
+        "MobileNetV2": {
+            "file": "industrial_defect_mobilenet.keras",
+            "image_size": [224, 224],
+            "preprocessing": "mobilenet_v2"
+        },
+        "ResNet50": {
+            "file": "industrial_defect_resnet50.keras",
+            "image_size": [224, 224],
+            "preprocessing": "resnet50"
+        }
+    }
+}
